@@ -1,0 +1,11 @@
+target/
+build/
+logs/
+*.log
+*.jar
+*.class
+.idea/
+*.iml
+.DS_Store
+.env*
+dependency-reduced-pom.xml
